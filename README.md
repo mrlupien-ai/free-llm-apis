@@ -3,7 +3,8 @@
 [![Verified Free APIs](https://img.shields.io/badge/Verified%20Free%20APIs-10-10b981?style=flat-square)](https://llms.free/apis)
 [![Last Verified](https://img.shields.io/badge/Last%20Verified-2026--11--28-0ea5e9?style=flat-square)](https://llms.free/changes)
 [![Live Uptime Status](https://img.shields.io/badge/Live%20Status-30--min%20Probes-22c55e?style=flat-square)](https://llms.free/status)
-[![Public REST API](https://img.shields.io/badge/Public%20API-JSON%20%26%20CSV-6366f1?style=flat-square)](https://llms.free/data)
+[![npm llms-free](https://img.shields.io/npm/v/llms-free?label=npm%20llms-free&style=flat-square&color=cb3837)](https://www.npmjs.com/package/llms-free)
+[![PyPI llms-free](https://img.shields.io/pypi/v/llms-free?label=PyPI%20llms-free&style=flat-square&color=3775a9)](https://pypi.org/project/llms-free/)
 
 A **daily-verified, zero-fluff directory** of hosted **Free LLM APIs** (no credit card required), live 30-minute uptime status, local open-weight models by GPU/Mac VRAM, and copy-paste configs for **Cursor, Claude Code, Codex CLI, Cline, Continue, Aider, and Python/Node.js**.
 
@@ -24,16 +25,16 @@ All providers below were verified live on **2026-11-28** and work without adding
 
 | Provider | Verified Free Limit | No Card | No Phone | OpenAI SDK | Live Status | Base URL | API Key |
 | --- | --- | :---: | :---: | :---: | :---: | --- | :---: |
-| [**Cloudflare Workers AI**](https://llms.free/apis/cloudflare-workers-ai) | `10,000 Neurons / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (256ms) | `https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/ai/v1` | [Get Key →](https://dash.cloudflare.com/profile/api-tokens) |
-| [**Cohere**](https://llms.free/apis/cohere) | `Trial key · 20 RPM · 1,000 / mo` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (131ms) | `https://api.cohere.ai/compatibility/v1` | [Get Key →](https://dashboard.cohere.com/api-keys) |
+| [**Cloudflare Workers AI**](https://llms.free/apis/cloudflare-workers-ai) | `10,000 Neurons / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (258ms) | `https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/ai/v1` | [Get Key →](https://dash.cloudflare.com/profile/api-tokens) |
+| [**Cohere**](https://llms.free/apis/cohere) | `Trial key · 20 RPM · 1,000 / mo` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (132ms) | `https://api.cohere.ai/compatibility/v1` | [Get Key →](https://dashboard.cohere.com/api-keys) |
 | [**Google AI Studio**](https://llms.free/apis/google-ai-studio) | `Per model, resets 00:00 PT` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (84ms) | `https://generativelanguage.googleapis.com/v1beta/openai` | [Get Key →](https://aistudio.google.com/apikey) |
-| [**Groq**](https://llms.free/apis/groq) | `30 RPM · 1,000 / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (224ms) | `https://api.groq.com/openai/v1` | [Get Key →](https://console.groq.com/keys) |
+| [**Groq**](https://llms.free/apis/groq) | `30 RPM · 1,000 / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (238ms) | `https://api.groq.com/openai/v1` | [Get Key →](https://console.groq.com/keys) |
 | [**LLM7.io**](https://llms.free/apis/llm7) | `Keyless / free token` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (146ms) | `https://api.llm7.io/v1` | [Get Key →](https://token.llm7.io/) |
-| [**NVIDIA NIM**](https://llms.free/apis/nvidia-nim) | `Not published by NVIDIA` | ✅ Yes | 📱 Phone | ✅ Base URL | 🟢 Up (103ms) | `https://integrate.api.nvidia.com/v1` | [Get Key →](https://build.nvidia.com/) |
-| [**OpenRouter**](https://llms.free/apis/openrouter) | `20 RPM · 50 / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (806ms) | `https://openrouter.ai/api/v1` | [Get Key →](https://openrouter.ai/settings/keys) |
+| [**NVIDIA NIM**](https://llms.free/apis/nvidia-nim) | `Not published by NVIDIA` | ✅ Yes | 📱 Phone | ✅ Base URL | 🟢 Up (104ms) | `https://integrate.api.nvidia.com/v1` | [Get Key →](https://build.nvidia.com/) |
+| [**OpenRouter**](https://llms.free/apis/openrouter) | `20 RPM · 50 / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (811ms) | `https://openrouter.ai/api/v1` | [Get Key →](https://openrouter.ai/settings/keys) |
 | [**OVHcloud AI Endpoints**](https://llms.free/apis/ovhcloud-ai-endpoints) | `2 RPM / IP (no key)` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (467ms) | `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` | [Get Key →](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/) |
 | [**SambaNova Cloud**](https://llms.free/apis/sambanova) | `20 RPM · 20 / day · 200K TPD` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (377ms) | `https://api.sambanova.ai/v1` | [Get Key →](https://cloud.sambanova.ai/apis) |
-| [**Z.AI (Zhipu GLM)**](https://llms.free/apis/z-ai) | `$0 Flash · concurrency cap` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (419ms) | `https://api.z.ai/api/paas/v4` | [Get Key →](https://z.ai/manage-apikey/apikey-list) |
+| [**Z.AI (Zhipu GLM)**](https://llms.free/apis/z-ai) | `$0 Flash · concurrency cap` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (240ms) | `https://api.z.ai/api/paas/v4` | [Get Key →](https://z.ai/manage-apikey/apikey-list) |
 
 > Need to filter by **No Card + No Phone + Vision + Embeddings** interactively? Open the **[full filterable directory on llms.free/apis](https://llms.free/apis)** or check **[30-minute uptime probes on llms.free/status](https://llms.free/status)**.
 

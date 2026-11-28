@@ -127,7 +127,8 @@ async function main() {
 [![Verified Free APIs](https://img.shields.io/badge/Verified%20Free%20APIs-${verified.length}-10b981?style=flat-square)](https://llms.free/apis)
 [![Last Verified](https://img.shields.io/badge/Last%20Verified-${newestChecked.replace(/-/g, '--')}-0ea5e9?style=flat-square)](https://llms.free/changes)
 [![Live Uptime Status](https://img.shields.io/badge/Live%20Status-30--min%20Probes-22c55e?style=flat-square)](https://llms.free/status)
-[![Public REST API](https://img.shields.io/badge/Public%20API-JSON%20%26%20CSV-6366f1?style=flat-square)](https://llms.free/data)
+[![npm llms-free](https://img.shields.io/npm/v/llms-free?label=npm%20llms-free&style=flat-square&color=cb3837)](https://www.npmjs.com/package/llms-free)
+[![PyPI llms-free](https://img.shields.io/pypi/v/llms-free?label=PyPI%20llms-free&style=flat-square&color=3775a9)](https://pypi.org/project/llms-free/)
 
 A **daily-verified, zero-fluff directory** of hosted **Free LLM APIs** (no credit card required), live 30-minute uptime status, local open-weight models by GPU/Mac VRAM, and copy-paste configs for **Cursor, Claude Code, Codex CLI, Cline, Continue, Aider, and Python/Node.js**.
 
