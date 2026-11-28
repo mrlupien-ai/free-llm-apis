@@ -1,0 +1,26 @@
+name: Report a Changed Limit or Retired Tier
+description: Flag an outdated rate limit, removed model ID, new credit-card requirement, or discontinued free tier.
+title: "[Change]: "
+labels: ["limit-change"]
+body:
+  - type: input
+    id: provider
+    attributes:
+      label: Provider Name or Slug
+      placeholder: e.g. groq, openrouter, z-ai
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Official Source URL Showing the Change
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What Changed?
+      description: Describe the old value vs. the new verified policy or rate limit.
+    validations:
+      required: true

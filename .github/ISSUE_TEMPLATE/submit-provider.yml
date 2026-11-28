@@ -1,0 +1,53 @@
+name: Submit a Free LLM API Provider
+description: Propose a hosted LLM API with a verified ongoing free tier (no credit card required).
+title: "[Provider]: "
+labels: ["new-provider"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Provider Name
+      placeholder: e.g. Example AI
+    validations:
+      required: true
+  - type: input
+    id: docs_url
+    attributes:
+      label: Official Documentation / Pricing URL
+      description: Must be a primary-source official page confirming the free tier limits.
+      placeholder: https://docs.example.com/pricing
+    validations:
+      required: true
+  - type: input
+    id: base_url
+    attributes:
+      label: API Base URL
+      placeholder: https://api.example.com/v1
+    validations:
+      required: true
+  - type: dropdown
+    id: card_required
+    attributes:
+      label: Does it require a credit card?
+      options:
+        - "No credit card required"
+        - "Credit card required (trial credits only)"
+    validations:
+      required: true
+  - type: dropdown
+    id: phone_required
+    attributes:
+      label: Does it require SMS / phone verification?
+      options:
+        - "No phone verification"
+        - "Phone verification required"
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Verified Free Tier Limits & Example Model ID
+      description: Include RPM, RPD/TPD, and at least one verified active model slug.
+      placeholder: "Model: ..., Limits: 30 RPM / 1,000 RPD"
+    validations:
+      required: true

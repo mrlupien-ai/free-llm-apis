@@ -1,0 +1,32 @@
+name: Daily README Sync from llms.free API
+
+on:
+  schedule:
+    # Runs daily at 05:00 UTC (after the 04:00 UTC live verification & deploy on llms.free)
+    - cron: '0 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Sync README.md from https://llms.free/api/v1/*
+        run: node scripts/sync-readme.mjs
+      - name: Commit updated README.md if changed
+        run: |
+          if [ -n "$(git status --porcelain README.md)" ]; then
+            git config user.name "llms-free-bot"
+            git config user.email "bot@llms.free"
+            git add README.md
+            git commit -m "docs: daily sync from llms.free API ($(date -u +%Y-%m-%d))"
+            git push origin HEAD:main
+          else
+            echo "README.md is already up to date."
+          fi

@@ -1,0 +1,117 @@
+# Free LLM APIs & Local Open Models (Daily Verified)
+
+[![Verified Free APIs](https://img.shields.io/badge/Verified%20Free%20APIs-10-10b981?style=flat-square)](https://llms.free/apis)
+[![Last Verified](https://img.shields.io/badge/Last%20Verified-2026--11--28-0ea5e9?style=flat-square)](https://llms.free/changes)
+[![Live Uptime Status](https://img.shields.io/badge/Live%20Status-30--min%20Probes-22c55e?style=flat-square)](https://llms.free/status)
+[![Public REST API](https://img.shields.io/badge/Public%20API-JSON%20%26%20CSV-6366f1?style=flat-square)](https://llms.free/data)
+
+A **daily-verified, zero-fluff directory** of hosted **Free LLM APIs** (no credit card required), live 30-minute uptime status, local open-weight models by GPU/Mac VRAM, and copy-paste configs for **Cursor, Claude Code, Codex CLI, Cline, Continue, Aider, and Python/Node.js**.
+
+> **Auto-synced every day at 05:00 UTC** directly from the public REST API at **[llms.free](https://llms.free)** — every limit is dated and linked to its official documentation, and retired or paid-only tiers are moved to the watchlist immediately so you never waste time on dead endpoints.
+
+### Quick Links on [llms.free](https://llms.free)
+- **[Free Zero-Sign-Up Playground](https://llms.free/#playground)** — Test free LLMs live in your browser with System Prompt, Temperature, TTFT/tok/s telemetry, and automatic HTTP 429 fallback.
+- **[AI Coding Tool & SDK Code Generator](https://llms.free/tools/llm-code-generator)** — Generate ready-to-paste configs for Cursor, Claude Code, Codex CLI, Cline, Continue, Aider, and Open WebUI.
+- **[LLM VRAM Calculator](https://llms.free/tools/llm-vram-calculator)** — Exact weights + KV cache + overhead math for your GPU or Apple Silicon Mac.
+- **[llms.txt Studio](https://llms.free/llms-txt)** — Auto-generate and validate `/llms.txt` from any website URL.
+- **[Interactive Public API Explorer](https://llms.free/data)** — Query live JSON or download CSV datasets with zero auth.
+
+---
+
+## Verified Free LLM APIs (10 Active · 9 No Phone Verif.)
+
+All providers below were verified live on **2026-11-28** and work without adding a credit card. Click any provider name for full rate-limit breakdowns, privacy policies, and ready-to-run starter code.
+
+| Provider | Verified Free Limit | No Card | No Phone | OpenAI SDK | Live Status | Base URL | API Key |
+| --- | --- | :---: | :---: | :---: | :---: | --- | :---: |
+| [**Cloudflare Workers AI**](https://llms.free/apis/cloudflare-workers-ai) | `10,000 Neurons / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (256ms) | `https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/ai/v1` | [Setup & Key →](https://llms.free/apis/cloudflare-workers-ai) |
+| [**Cohere**](https://llms.free/apis/cohere) | `Trial key · 20 RPM · 1,000 / mo` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (131ms) | `https://api.cohere.ai/compatibility/v1` | [Setup & Key →](https://llms.free/apis/cohere) |
+| [**Google AI Studio**](https://llms.free/apis/google-ai-studio) | `Per model, resets 00:00 PT` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (84ms) | `https://generativelanguage.googleapis.com/v1beta/openai` | [Setup & Key →](https://llms.free/apis/google-ai-studio) |
+| [**Groq**](https://llms.free/apis/groq) | `30 RPM · 1,000 / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (238ms) | `https://api.groq.com/openai/v1` | [Setup & Key →](https://llms.free/apis/groq) |
+| [**LLM7.io**](https://llms.free/apis/llm7) | `Keyless / free token` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (146ms) | `https://api.llm7.io/v1` | [Setup & Key →](https://llms.free/apis/llm7) |
+| [**NVIDIA NIM**](https://llms.free/apis/nvidia-nim) | `Not published by NVIDIA` | ✅ Yes | 📱 Phone | ✅ Base URL | 🟢 Up (103ms) | `https://integrate.api.nvidia.com/v1` | [Setup & Key →](https://llms.free/apis/nvidia-nim) |
+| [**OpenRouter**](https://llms.free/apis/openrouter) | `20 RPM · 50 / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (806ms) | `https://openrouter.ai/api/v1` | [Setup & Key →](https://llms.free/apis/openrouter) |
+| [**OVHcloud AI Endpoints**](https://llms.free/apis/ovhcloud-ai-endpoints) | `2 RPM / IP (no key)` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (467ms) | `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` | [Setup & Key →](https://llms.free/apis/ovhcloud-ai-endpoints) |
+| [**SambaNova Cloud**](https://llms.free/apis/sambanova) | `20 RPM · 20 / day · 200K TPD` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (363ms) | `https://api.sambanova.ai/v1` | [Setup & Key →](https://llms.free/apis/sambanova) |
+| [**Z.AI (Zhipu GLM)**](https://llms.free/apis/z-ai) | `$0 Flash · concurrency cap` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (504ms) | `https://api.z.ai/api/paas/v4` | [Setup & Key →](https://llms.free/apis/z-ai) |
+
+> Need to filter by **No Card + No Phone + Vision + Embeddings** interactively? Open the **[full filterable directory on llms.free/apis](https://llms.free/apis)** or check **[30-minute uptime probes on llms.free/status](https://llms.free/status)**.
+
+---
+
+## Trial Credits, Paid-Only & Retired Watchlist (7 Tracked)
+
+Many "free LLM" lists still advertise services that quietly ended their free API tier. We track them transparently so you do not waste time debugging HTTP 402/403 billing errors:
+
+| Provider | Current Status | Official Verification Finding | Checked |
+| --- | --- | --- | :---: |
+| [**Anthropic (Claude API)**](https://llms.free/apis/anthropic) | 🟡 Trial Credits Only | New users receive free test credits; ongoing usage is billed per token, with monthly API credits included on Max ($100), Ultra ($200) and Team (up to $500) plans. | `2026-11-28` |
+| [**Cerebras Inference**](https://llms.free/apis/cerebras) | 🟡 Trial Credits Only | No permanent free tier; $5 trial credits for 30 days after adding a payment method. | `2026-11-28` |
+| [**DeepSeek**](https://llms.free/apis/deepseek) | 🟠 Paid Only | Prepaid top-up required; off-peak hours (weekends and off-peak UTC windows) are discounted 50%. | `2026-11-28` |
+| [**GitHub Models**](https://llms.free/apis/github-models) | 🔴 Retired / Discontinued | Retired on July 30, 2026; inference endpoint is no longer available. | `2026-11-28` |
+| [**Hugging Face Inference Providers**](https://llms.free/apis/hugging-face) | 🟡 Trial Credits Only | Free accounts must buy credits; PRO and team plans include monthly credits. | `2026-11-28` |
+| [**Mistral La Plateforme**](https://llms.free/apis/mistral) | 🔴 Retired / Discontinued | Free mode covers Vibe and Studio only; API keys require billing activation. | `2026-11-28` |
+| [**OpenAI**](https://llms.free/apis/openai) | 🟡 Trial Credits Only | Usage tiers table lists Free ($100/month usage limit in allowed geographies); Build tier starts at $5 in total credit purchases. | `2026-11-28` |
+
+---
+
+## Open-Weight Models for Local Hardware (8 Benchmarked)
+
+Want **zero rate limits** and **100% local privacy**? Run open-weight models locally with [Ollama](https://llms.free/local/ollama), [LM Studio](https://llms.free/local/lm-studio), [llama.cpp](https://llms.free/local/llama-cpp), or [vLLM](https://llms.free/local/vllm). Use the **[LLM VRAM Calculator](https://llms.free/tools/llm-vram-calculator)** for exact context-window memory budgets.
+
+| Model | Maker | Size | Q4 VRAM | License | Capabilities |
+| --- | --- | :---: | :---: | --- | --- |
+| [**Gemma 3 12B**](https://llms.free/models/gemma-3-12b) | Google | 12.2B | `11.4 GB` | Gemma Terms | chat, vision |
+| [**gpt-oss-120b**](https://llms.free/models/gpt-oss-120b) | OpenAI | 116.8B | `75.5 GB` | Apache 2.0 | chat, tools, coding |
+| [**gpt-oss-20b**](https://llms.free/models/gpt-oss-20b) | OpenAI | 20.9B | `14.3 GB` | Apache 2.0 | chat, tools, coding |
+| [**Llama 3.1 8B**](https://llms.free/models/llama-3-1-8b) | Meta | 8B | `6.7 GB` | Llama 3.1 Community | chat, tools |
+| [**Llama 3.2 3B**](https://llms.free/models/llama-3-2-3b) | Meta | 3.2B | `3.5 GB` | Llama 3.2 Community | chat |
+| [**Llama 3.3 70B**](https://llms.free/models/llama-3-3-70b) | Meta | 70.6B | `48 GB` | Llama 3.3 Community | chat, tools, coding |
+| [**Mistral Small 3.1 24B**](https://llms.free/models/mistral-small-3-1) | Mistral AI | 24B | `17.1 GB` | Apache 2.0 | chat, vision, tools |
+| [**Qwen2.5 7B**](https://llms.free/models/qwen2-5-7b) | Alibaba | 7.6B | `5.9 GB` | Apache 2.0 | chat, tools, coding |
+
+---
+
+## Code Examples & AI Coding Tool Configs
+
+All examples in [`code-examples/`](./code-examples/) use verified active endpoints and model IDs (zero `api.example.com` placeholders):
+
+- **Python OpenAI SDK Quickstart:** [`code-examples/python/openai_sdk_quickstart.py`](./code-examples/python/openai_sdk_quickstart.py)
+- **Automatic HTTP 429 Multi-Provider Fallback (Python):** [`code-examples/python/multi_provider_fallback.py`](./code-examples/python/multi_provider_fallback.py)
+- **Node.js / TypeScript OpenAI SDK Quickstart:** [`code-examples/nodejs/openai_sdk_quickstart.mjs`](./code-examples/nodejs/openai_sdk_quickstart.mjs)
+- **cURL Quickstart (including keyless OVHcloud EU):** [`code-examples/curl/quickstart.sh`](./code-examples/curl/quickstart.sh)
+- **Cursor IDE Config:** [`code-examples/ai-coding-tools/cursor.md`](./code-examples/ai-coding-tools/cursor.md)
+- **Claude Code Env Setup:** [`code-examples/ai-coding-tools/claude-code.md`](./code-examples/ai-coding-tools/claude-code.md)
+- **Cline & Continue.dev JSON Config:** [`code-examples/ai-coding-tools/cline-continue.md`](./code-examples/ai-coding-tools/cline-continue.md)
+- **Aider CLI Setup:** [`code-examples/ai-coding-tools/aider.md`](./code-examples/ai-coding-tools/aider.md)
+
+---
+
+## Free Public REST API (No Key Required, CORS `*`)
+
+You can consume the exact same live dataset programmatically in your apps, scripts, or AI agents:
+
+```bash
+# All verified free APIs that require neither a credit card nor phone verification
+curl -s "https://llms.free/api/v1/providers?status=verified&noCard=true&noPhone=true"
+
+# Local open-weight coding models that fit in 8 GB VRAM
+curl -s "https://llms.free/api/v1/models?maxVram=8&capability=coding"
+
+# Live 30-minute uptime & latency status for all verified providers
+curl -s "https://llms.free/api/v1/status"
+```
+
+Static bulk exports are also available at [`https://llms.free/data.json`](https://llms.free/data.json), [`https://llms.free/data/providers.csv`](https://llms.free/data/providers.csv), and [`https://llms.free/data/models.csv`](https://llms.free/data/models.csv).
+
+---
+
+## Contributing
+
+- **Know a genuinely free LLM API (no credit card)?** [Submit a Provider](https://github.com/mrlupien-ai/free-llm-apis/issues/new?template=submit-provider.yml).
+- **Spot a changed limit or retired free tier?** [Report a Change](https://github.com/mrlupien-ai/free-llm-apis/issues/new?template=report-change.yml).
+- Read [`CONTRIBUTING.md`](./CONTRIBUTING.md) for verification rules and PR guidelines for `code-examples/`.
+
+---
+
+*Last synced automatically on **2026-11-28** from [llms.free](https://llms.free) · Licensed under [MIT](./LICENSE).*
