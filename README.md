@@ -24,16 +24,16 @@ All providers below were verified live on **2026-11-28** and work without adding
 
 | Provider | Verified Free Limit | No Card | No Phone | OpenAI SDK | Live Status | Base URL | API Key |
 | --- | --- | :---: | :---: | :---: | :---: | --- | :---: |
-| [**Cloudflare Workers AI**](https://llms.free/apis/cloudflare-workers-ai) | `10,000 Neurons / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (256ms) | `https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/ai/v1` | [Setup & Key →](https://llms.free/apis/cloudflare-workers-ai) |
-| [**Cohere**](https://llms.free/apis/cohere) | `Trial key · 20 RPM · 1,000 / mo` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (131ms) | `https://api.cohere.ai/compatibility/v1` | [Setup & Key →](https://llms.free/apis/cohere) |
-| [**Google AI Studio**](https://llms.free/apis/google-ai-studio) | `Per model, resets 00:00 PT` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (84ms) | `https://generativelanguage.googleapis.com/v1beta/openai` | [Setup & Key →](https://llms.free/apis/google-ai-studio) |
-| [**Groq**](https://llms.free/apis/groq) | `30 RPM · 1,000 / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (238ms) | `https://api.groq.com/openai/v1` | [Setup & Key →](https://llms.free/apis/groq) |
-| [**LLM7.io**](https://llms.free/apis/llm7) | `Keyless / free token` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (146ms) | `https://api.llm7.io/v1` | [Setup & Key →](https://llms.free/apis/llm7) |
-| [**NVIDIA NIM**](https://llms.free/apis/nvidia-nim) | `Not published by NVIDIA` | ✅ Yes | 📱 Phone | ✅ Base URL | 🟢 Up (103ms) | `https://integrate.api.nvidia.com/v1` | [Setup & Key →](https://llms.free/apis/nvidia-nim) |
-| [**OpenRouter**](https://llms.free/apis/openrouter) | `20 RPM · 50 / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (806ms) | `https://openrouter.ai/api/v1` | [Setup & Key →](https://llms.free/apis/openrouter) |
-| [**OVHcloud AI Endpoints**](https://llms.free/apis/ovhcloud-ai-endpoints) | `2 RPM / IP (no key)` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (467ms) | `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` | [Setup & Key →](https://llms.free/apis/ovhcloud-ai-endpoints) |
-| [**SambaNova Cloud**](https://llms.free/apis/sambanova) | `20 RPM · 20 / day · 200K TPD` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (363ms) | `https://api.sambanova.ai/v1` | [Setup & Key →](https://llms.free/apis/sambanova) |
-| [**Z.AI (Zhipu GLM)**](https://llms.free/apis/z-ai) | `$0 Flash · concurrency cap` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (504ms) | `https://api.z.ai/api/paas/v4` | [Setup & Key →](https://llms.free/apis/z-ai) |
+| [**Cloudflare Workers AI**](https://llms.free/apis/cloudflare-workers-ai) | `10,000 Neurons / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (256ms) | `https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/ai/v1` | [Get Key →](https://dash.cloudflare.com/profile/api-tokens) |
+| [**Cohere**](https://llms.free/apis/cohere) | `Trial key · 20 RPM · 1,000 / mo` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (131ms) | `https://api.cohere.ai/compatibility/v1` | [Get Key →](https://dashboard.cohere.com/api-keys) |
+| [**Google AI Studio**](https://llms.free/apis/google-ai-studio) | `Per model, resets 00:00 PT` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (84ms) | `https://generativelanguage.googleapis.com/v1beta/openai` | [Get Key →](https://aistudio.google.com/apikey) |
+| [**Groq**](https://llms.free/apis/groq) | `30 RPM · 1,000 / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (224ms) | `https://api.groq.com/openai/v1` | [Get Key →](https://console.groq.com/keys) |
+| [**LLM7.io**](https://llms.free/apis/llm7) | `Keyless / free token` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (146ms) | `https://api.llm7.io/v1` | [Get Key →](https://token.llm7.io/) |
+| [**NVIDIA NIM**](https://llms.free/apis/nvidia-nim) | `Not published by NVIDIA` | ✅ Yes | 📱 Phone | ✅ Base URL | 🟢 Up (103ms) | `https://integrate.api.nvidia.com/v1` | [Get Key →](https://build.nvidia.com/) |
+| [**OpenRouter**](https://llms.free/apis/openrouter) | `20 RPM · 50 / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (806ms) | `https://openrouter.ai/api/v1` | [Get Key →](https://openrouter.ai/settings/keys) |
+| [**OVHcloud AI Endpoints**](https://llms.free/apis/ovhcloud-ai-endpoints) | `2 RPM / IP (no key)` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (467ms) | `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` | [Get Key →](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/) |
+| [**SambaNova Cloud**](https://llms.free/apis/sambanova) | `20 RPM · 20 / day · 200K TPD` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (377ms) | `https://api.sambanova.ai/v1` | [Get Key →](https://cloud.sambanova.ai/apis) |
+| [**Z.AI (Zhipu GLM)**](https://llms.free/apis/z-ai) | `$0 Flash · concurrency cap` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (419ms) | `https://api.z.ai/api/paas/v4` | [Get Key →](https://z.ai/manage-apikey/apikey-list) |
 
 > Need to filter by **No Card + No Phone + Vision + Embeddings** interactively? Open the **[full filterable directory on llms.free/apis](https://llms.free/apis)** or check **[30-minute uptime probes on llms.free/status](https://llms.free/status)**.
 
@@ -45,23 +45,25 @@ Many "free LLM" lists still advertise services that quietly ended their free API
 
 | Provider | Current Status | Official Verification Finding | Checked |
 | --- | --- | --- | :---: |
-| [**Anthropic (Claude API)**](https://llms.free/apis/anthropic) | 🟡 Trial Credits Only | New users receive free test credits; ongoing usage is billed per token, with monthly API credits included on Max ($100), Ultra ($200) and Team (up to $500) plans. | `2026-11-28` |
-| [**Cerebras Inference**](https://llms.free/apis/cerebras) | 🟡 Trial Credits Only | No permanent free tier; $5 trial credits for 30 days after adding a payment method. | `2026-11-28` |
-| [**DeepSeek**](https://llms.free/apis/deepseek) | 🟠 Paid Only | Prepaid top-up required; off-peak hours (weekends and off-peak UTC windows) are discounted 50%. | `2026-11-28` |
-| [**GitHub Models**](https://llms.free/apis/github-models) | 🔴 Retired / Discontinued | Retired on July 30, 2026; inference endpoint is no longer available. | `2026-11-28` |
-| [**Hugging Face Inference Providers**](https://llms.free/apis/hugging-face) | 🟡 Trial Credits Only | Free accounts must buy credits; PRO and team plans include monthly credits. | `2026-11-28` |
-| [**Mistral La Plateforme**](https://llms.free/apis/mistral) | 🔴 Retired / Discontinued | Free mode covers Vibe and Studio only; API keys require billing activation. | `2026-11-28` |
-| [**OpenAI**](https://llms.free/apis/openai) | 🟡 Trial Credits Only | Usage tiers table lists Free ($100/month usage limit in allowed geographies); Build tier starts at $5 in total credit purchases. | `2026-11-28` |
+| [**Anthropic (Claude API)**](https://llms.free/apis/anthropic) | 🟡 Trial Credits Only | Pricing docs state: 'New users receive free credits to test the API.' There is no permanent free tier; separately, API credits for subscribers lists monthly API credits for Max ($100), Ultra ($200) and Team (up to $500 pooled) plans. | `2026-11-28` |
+| [**Cerebras Inference**](https://llms.free/apis/cerebras) | 🟡 Trial Credits Only | No permanent free tier. New accounts get $5 trial credits after adding a payment method, expiring after 30 days. | `2026-11-28` |
+| [**DeepSeek**](https://llms.free/apis/deepseek) | 🟠 Paid Only | No permanent free API tier; DeepSeek API operates on a prepaid top-up model billed per million tokens, with 50% off-peak discounts. | `2026-11-28` |
+| [**GitHub Models**](https://llms.free/apis/github-models) | 🔴 Retired / Discontinued | GitHub Models was fully retired on July 30, 2026; the inference API is no longer available. | `2026-11-28` |
+| [**Hugging Face Inference Providers**](https://llms.free/apis/hugging-face) | 🟡 Trial Credits Only | Free accounts get no monthly credits; they must buy credits. PRO, Team and Enterprise include monthly credits. | `2026-11-28` |
+| [**Mistral La Plateforme**](https://llms.free/apis/mistral) | 🔴 Retired / Discontinued | Free mode is the default state for new accounts covering Vibe and Studio, while paid plans and billing activation govern API usage. | `2026-11-28` |
+| [**OpenAI**](https://llms.free/apis/openai) | 🟡 Trial Credits Only | The OpenAI API usage tiers table lists a Free tier ('User must be in an allowed geography', '$100 / month' usage limit); paid usage tiers begin at Build ($5 in total credit purchases) for standard rate limits across flagship models. | `2026-11-28` |
 
 ---
 
-## Open-Weight Models for Local Hardware (8 Benchmarked)
+## Open-Weight Models for Local Hardware (11 Benchmarked)
 
 Want **zero rate limits** and **100% local privacy**? Run open-weight models locally with [Ollama](https://llms.free/local/ollama), [LM Studio](https://llms.free/local/lm-studio), [llama.cpp](https://llms.free/local/llama-cpp), or [vLLM](https://llms.free/local/vllm). Use the **[LLM VRAM Calculator](https://llms.free/tools/llm-vram-calculator)** for exact context-window memory budgets.
 
 | Model | Maker | Size | Q4 VRAM | License | Capabilities |
 | --- | --- | :---: | :---: | --- | --- |
+| [**DeepSeek-R1 8B**](https://llms.free/models/deepseek-r1-8b) | DeepSeek | 8B | `6.7 GB` | MIT | chat, coding |
 | [**Gemma 3 12B**](https://llms.free/models/gemma-3-12b) | Google | 12.2B | `11.4 GB` | Gemma Terms | chat, vision |
+| [**Gemma 3 27B**](https://llms.free/models/gemma-3-27b) | Google | 27.4B | `21.9 GB` | Gemma Terms | chat, vision, coding |
 | [**gpt-oss-120b**](https://llms.free/models/gpt-oss-120b) | OpenAI | 116.8B | `75.5 GB` | Apache 2.0 | chat, tools, coding |
 | [**gpt-oss-20b**](https://llms.free/models/gpt-oss-20b) | OpenAI | 20.9B | `14.3 GB` | Apache 2.0 | chat, tools, coding |
 | [**Llama 3.1 8B**](https://llms.free/models/llama-3-1-8b) | Meta | 8B | `6.7 GB` | Llama 3.1 Community | chat, tools |
@@ -69,6 +71,7 @@ Want **zero rate limits** and **100% local privacy**? Run open-weight models loc
 | [**Llama 3.3 70B**](https://llms.free/models/llama-3-3-70b) | Meta | 70.6B | `48 GB` | Llama 3.3 Community | chat, tools, coding |
 | [**Mistral Small 3.1 24B**](https://llms.free/models/mistral-small-3-1) | Mistral AI | 24B | `17.1 GB` | Apache 2.0 | chat, vision, tools |
 | [**Qwen2.5 7B**](https://llms.free/models/qwen2-5-7b) | Alibaba | 7.6B | `5.9 GB` | Apache 2.0 | chat, tools, coding |
+| [**Qwen3 8B**](https://llms.free/models/qwen3-8b) | Alibaba | 8.2B | `6.9 GB` | Apache 2.0 | chat, coding, tools |
 
 ---
 
