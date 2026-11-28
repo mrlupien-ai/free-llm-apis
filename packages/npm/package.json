@@ -1,0 +1,42 @@
+{
+  "name": "llms-free",
+  "version": "1.0.0",
+  "description": "CLI and zero-dependency client for daily-verified Free LLM APIs (no credit card), live 30-min uptime status, and local open-weight model VRAM requirements from llms.free.",
+  "type": "module",
+  "main": "./index.mjs",
+  "bin": {
+    "llms-free": "./bin/llms-free.mjs"
+  },
+  "files": [
+    "bin/",
+    "index.mjs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "llm",
+    "free-llm",
+    "free-llm-api",
+    "openai-compatible",
+    "groq",
+    "openrouter",
+    "gemini",
+    "ollama",
+    "vram",
+    "ai-api",
+    "cli"
+  ],
+  "homepage": "https://llms.free",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mrlupien-ai/free-llm-apis.git",
+    "directory": "packages/npm"
+  },
+  "bugs": {
+    "url": "https://github.com/mrlupien-ai/free-llm-apis/issues"
+  },
+  "author": "llms.free (https://llms.free)",
+  "license": "MIT"
+}
