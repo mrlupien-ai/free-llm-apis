@@ -132,9 +132,9 @@ async function main() {
 
 A **daily-verified, zero-fluff directory** of hosted **Free LLM APIs** (no credit card required), live 30-minute uptime status, local open-weight models by GPU/Mac VRAM, and copy-paste configs for **Cursor, Claude Code, Codex CLI, Cline, Continue, Aider, and Python/Node.js**.
 
-> **Auto-synced every day at 05:00 UTC** directly from the public REST API at **[llms.free](https://llms.free)** — every limit is dated and linked to its official documentation, and retired or paid-only tiers are moved to the watchlist immediately so you never waste time on dead endpoints.
+> **Auto-synced every day at 05:00 UTC** directly from the public REST API at **[LLMs.free](https://llms.free)** — every limit is dated and linked to its official documentation, and retired or paid-only tiers are moved to the watchlist immediately so you never waste time on dead endpoints.
 
-### Quick Links on [llms.free](https://llms.free)
+### Quick Links on [LLMs.free](https://llms.free)
 - **[Free Zero-Sign-Up Playground](https://llms.free/#playground)** — Test free LLMs live in your browser with System Prompt, Temperature, TTFT/tok/s telemetry, and automatic HTTP 429 fallback.
 - **[AI Coding Tool & SDK Code Generator](https://llms.free/tools/llm-code-generator)** — Generate ready-to-paste configs for Cursor, Claude Code, Codex CLI, Cline, Continue, Aider, and Open WebUI.
 - **[LLM VRAM Calculator](https://llms.free/tools/llm-vram-calculator)** — Exact weights + KV cache + overhead math for your GPU or Apple Silicon Mac.
@@ -217,7 +217,7 @@ Static bulk exports are also available at [\`https://llms.free/data.json\`](http
 
 ---
 
-*Last synced automatically on **${today}** from [llms.free](https://llms.free) · Licensed under [MIT](./LICENSE).*
+*Last synced automatically on **${today}** from [LLMs.free](https://llms.free) · Licensed under [MIT](./LICENSE).*
 `;
 
   const outPath = path.resolve('README.md');
