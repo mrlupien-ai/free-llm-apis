@@ -1,7 +1,7 @@
 # Free LLM APIs & Local Open Models (Daily Verified)
 
 [![Verified Free APIs](https://img.shields.io/badge/Verified%20Free%20APIs-10-10b981?style=flat-square)](https://llms.free/apis)
-[![Last Verified](https://img.shields.io/badge/Last%20Verified-2026--12--02-0ea5e9?style=flat-square)](https://llms.free/changes)
+[![Last Verified](https://img.shields.io/badge/Last%20Verified-2026--12--03-0ea5e9?style=flat-square)](https://llms.free/changes)
 [![Live Uptime Status](https://img.shields.io/badge/Live%20Status-30--min%20Probes-22c55e?style=flat-square)](https://llms.free/status)
 [![npm llms-free](https://img.shields.io/npm/v/llms-free?label=npm%20llms-free&style=flat-square&color=cb3837)](https://www.npmjs.com/package/llms-free)
 [![PyPI llms-free](https://img.shields.io/pypi/v/llms-free?label=PyPI%20llms-free&style=flat-square&color=3775a9)](https://pypi.org/project/llms-free/)
@@ -21,20 +21,20 @@ A **daily-verified, zero-fluff directory** of hosted **Free LLM APIs** (no credi
 
 ## Verified Free LLM APIs (10 Active · 9 No Phone Verif.)
 
-All providers below were verified live on **2026-12-02** and work without adding a credit card. Click any provider name for full rate-limit breakdowns, privacy policies, and ready-to-run starter code.
+All providers below were verified live on **2026-12-03** and work without adding a credit card. Click any provider name for full rate-limit breakdowns, privacy policies, and ready-to-run starter code.
 
 | Provider | Verified Free Limit | No Card | No Phone | OpenAI SDK | Live Status | Base URL | API Key |
 | --- | --- | :---: | :---: | :---: | :---: | --- | :---: |
-| [**Cloudflare Workers AI**](https://llms.free/apis/cloudflare-workers-ai) | `10,000 Neurons / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (196ms) | `https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/ai/v1` | [Get Key →](https://dash.cloudflare.com/profile/api-tokens) |
-| [**Cohere**](https://llms.free/apis/cohere) | `Trial key · 20 RPM · 1,000 / mo` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (133ms) | `https://api.cohere.ai/compatibility/v1` | [Get Key →](https://dashboard.cohere.com/api-keys) |
-| [**Google AI Studio**](https://llms.free/apis/google-ai-studio) | `Per model, resets 00:00 PT` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (78ms) | `https://generativelanguage.googleapis.com/v1beta/openai` | [Get Key →](https://aistudio.google.com/apikey) |
-| [**Groq**](https://llms.free/apis/groq) | `30 RPM · 1,000 / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (206ms) | `https://api.groq.com/openai/v1` | [Get Key →](https://console.groq.com/keys) |
-| [**LLM7.io**](https://llms.free/apis/llm7) | `Keyless / free token` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (155ms) | `https://api.llm7.io/v1` | [Get Key →](https://token.llm7.io/) |
-| [**NVIDIA NIM**](https://llms.free/apis/nvidia-nim) | `Not published by NVIDIA` | ✅ Yes | 📱 Phone | ✅ Base URL | 🟢 Up (89ms) | `https://integrate.api.nvidia.com/v1` | [Get Key →](https://build.nvidia.com/) |
-| [**OpenRouter**](https://llms.free/apis/openrouter) | `20 RPM · 50 / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (785ms) | `https://openrouter.ai/api/v1` | [Get Key →](https://openrouter.ai/settings/keys) |
-| [**OVHcloud AI Endpoints**](https://llms.free/apis/ovhcloud-ai-endpoints) | `2 RPM / IP (no key)` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (505ms) | `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` | [Get Key →](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/) |
-| [**SambaNova Cloud**](https://llms.free/apis/sambanova) | `20 RPM · 20 / day · 200K TPD` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (228ms) | `https://api.sambanova.ai/v1` | [Get Key →](https://cloud.sambanova.ai/apis) |
-| [**Z.AI (Zhipu GLM)**](https://llms.free/apis/z-ai) | `$0 Flash · concurrency cap` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (206ms) | `https://api.z.ai/api/paas/v4` | [Get Key →](https://z.ai/manage-apikey/apikey-list) |
+| [**Cloudflare Workers AI**](https://llms.free/apis/cloudflare-workers-ai) | `10,000 Neurons / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (220ms) | `https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/ai/v1` | [Get Key →](https://dash.cloudflare.com/profile/api-tokens) |
+| [**Cohere**](https://llms.free/apis/cohere) | `Trial key · 20 RPM · 1,000 / mo` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (128ms) | `https://api.cohere.ai/compatibility/v1` | [Get Key →](https://dashboard.cohere.com/api-keys) |
+| [**Google AI Studio**](https://llms.free/apis/google-ai-studio) | `Per model, resets 00:00 PT` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (90ms) | `https://generativelanguage.googleapis.com/v1beta/openai` | [Get Key →](https://aistudio.google.com/apikey) |
+| [**Groq**](https://llms.free/apis/groq) | `30 RPM · 1,000 / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (205ms) | `https://api.groq.com/openai/v1` | [Get Key →](https://console.groq.com/keys) |
+| [**LLM7.io**](https://llms.free/apis/llm7) | `Keyless / free token` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (135ms) | `https://api.llm7.io/v1` | [Get Key →](https://token.llm7.io/) |
+| [**NVIDIA NIM**](https://llms.free/apis/nvidia-nim) | `Not published by NVIDIA` | ✅ Yes | 📱 Phone | ✅ Base URL | 🟢 Up (99ms) | `https://integrate.api.nvidia.com/v1` | [Get Key →](https://build.nvidia.com/) |
+| [**OpenRouter**](https://llms.free/apis/openrouter) | `20 RPM · 50 / day` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (721ms) | `https://openrouter.ai/api/v1` | [Get Key →](https://openrouter.ai/settings/keys) |
+| [**OVHcloud AI Endpoints**](https://llms.free/apis/ovhcloud-ai-endpoints) | `2 RPM / IP (no key)` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (394ms) | `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` | [Get Key →](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/) |
+| [**SambaNova Cloud**](https://llms.free/apis/sambanova) | `20 RPM · 20 / day · 200K TPD` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (245ms) | `https://api.sambanova.ai/v1` | [Get Key →](https://cloud.sambanova.ai/apis) |
+| [**Z.AI (Zhipu GLM)**](https://llms.free/apis/z-ai) | `$0 Flash · concurrency cap` | ✅ Yes | ✅ Yes | ✅ Base URL | 🟢 Up (187ms) | `https://api.z.ai/api/paas/v4` | [Get Key →](https://z.ai/manage-apikey/apikey-list) |
 
 > Need to filter by **No Card + No Phone + Vision + Embeddings** interactively? Open the **[full filterable directory on llms.free/apis](https://llms.free/apis)** or check **[30-minute uptime probes on llms.free/status](https://llms.free/status)**.
 
@@ -46,13 +46,13 @@ Many "free LLM" lists still advertise services that quietly ended their free API
 
 | Provider | Current Status | Official Verification Finding | Checked |
 | --- | --- | --- | :---: |
-| [**Anthropic (Claude API)**](https://llms.free/apis/anthropic) | 🟡 Trial Credits Only | Pricing docs state: 'New users receive free credits to test the API.' There is no permanent free tier; separately, API credits for subscribers lists monthly API credits for Max ($100), Ultra ($200) and Team (up to $500 pooled) plans. | `2026-12-02` |
-| [**Cerebras Inference**](https://llms.free/apis/cerebras) | 🟡 Trial Credits Only | No permanent free tier. New accounts get $5 trial credits after adding a payment method, expiring after 30 days. | `2026-12-02` |
-| [**DeepSeek**](https://llms.free/apis/deepseek) | 🟠 Paid Only | No permanent free API tier; DeepSeek API operates on a prepaid top-up model billed per million tokens, with 50% off-peak discounts. | `2026-12-02` |
-| [**GitHub Models**](https://llms.free/apis/github-models) | 🔴 Retired / Discontinued | GitHub Models was fully retired on July 30, 2026; the inference API is no longer available. | `2026-12-02` |
-| [**Hugging Face Inference Providers**](https://llms.free/apis/hugging-face) | 🟡 Trial Credits Only | Free accounts get no monthly credits; they must buy credits. PRO, Team and Enterprise include monthly credits. | `2026-12-02` |
-| [**Mistral La Plateforme**](https://llms.free/apis/mistral) | 🔴 Retired / Discontinued | Free mode is the default state for new accounts covering Vibe and Studio, while paid plans and billing activation govern API usage. | `2026-12-02` |
-| [**OpenAI**](https://llms.free/apis/openai) | 🟡 Trial Credits Only | The OpenAI API usage tiers table lists a Free tier ('User must be in an allowed geography', '$100 / month' usage limit); paid usage tiers begin at Build ($5 in total credit purchases) for standard rate limits across flagship models. | `2026-12-02` |
+| [**Anthropic (Claude API)**](https://llms.free/apis/anthropic) | 🟡 Trial Credits Only | Pricing docs state: 'New users receive free credits to test the API.' There is no permanent free tier; separately, API credits for subscribers lists monthly API credits for Max ($100), Ultra ($200) and Team (up to $500 pooled) plans. | `2026-12-03` |
+| [**Cerebras Inference**](https://llms.free/apis/cerebras) | 🟡 Trial Credits Only | No permanent free tier. New accounts get $5 trial credits after adding a payment method, expiring after 30 days. | `2026-12-03` |
+| [**DeepSeek**](https://llms.free/apis/deepseek) | 🟠 Paid Only | No permanent free API tier; DeepSeek API operates on a prepaid top-up model billed per million tokens, with 50% off-peak discounts. | `2026-12-03` |
+| [**GitHub Models**](https://llms.free/apis/github-models) | 🔴 Retired / Discontinued | GitHub Models was fully retired on July 30, 2026; the inference API is no longer available. | `2026-12-03` |
+| [**Hugging Face Inference Providers**](https://llms.free/apis/hugging-face) | 🟡 Trial Credits Only | Free accounts get no monthly credits; they must buy credits. PRO, Team and Enterprise include monthly credits. | `2026-12-03` |
+| [**Mistral La Plateforme**](https://llms.free/apis/mistral) | 🔴 Retired / Discontinued | Free mode is the default state for new accounts covering Vibe and Studio, while paid plans and billing activation govern API usage. | `2026-12-03` |
+| [**OpenAI**](https://llms.free/apis/openai) | 🟡 Trial Credits Only | The OpenAI API usage tiers table lists a Free tier ('User must be in an allowed geography', '$100 / month' usage limit); paid usage tiers begin at Build ($5 in total credit purchases) for standard rate limits across flagship models. | `2026-12-03` |
 
 ---
 
@@ -118,4 +118,4 @@ Static bulk exports are also available at [`https://llms.free/data.json`](https:
 
 ---
 
-*Last synced automatically on **2026-12-02** from [LLMs.free](https://llms.free) · Licensed under [MIT](./LICENSE).*
+*Last synced automatically on **2026-12-03** from [LLMs.free](https://llms.free) · Licensed under [MIT](./LICENSE).*
